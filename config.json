@@ -1,0 +1,11 @@
+{
+  "htier_server_host": "127.0.0.1",
+  "htier_server_port": 8089,
+  "htier_server_dir": "../htier-server",
+  "htier_server_exe_path": "/home/vzadmin/Downloads/htiers/htier/htier-server",
+  "panel_port": 42001,
+  "admin_api_token": "change-me-htier-admin-token",
+  "admin_username": "admin@styrone.com",
+  "admin_password": "",
+  "admin_password_hash": "$2b$12$O05nUH.NXVcJMbYSxsmsrejAA79iKJiIhTtOARdamIfYvqrasO7Lm"
+}
